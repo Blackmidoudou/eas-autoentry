@@ -1,17 +1,17 @@
 {
-  "version": "1.7.39",
-  "released_at": "2026-11-05 13:22",
-  "notes": "市场处置口径调整：只跳过「录入」状态的明细，其余照录；多条明细合并时材料费累加、结算金额累加，工时费=合并结算金额−合并材料费，合计按结算金额填。台账导入时若 EAS 已有索赔单和结算单，直接按成功接续并导入两个单号，不再重跑。",
+  "version": "1.7.40",
+  "released_at": "2026-12-04 18:04",
+  "notes": "修复保养单误用同车其他业务完成记录的问题：完成状态按 VIN + 完整委托书号精确匹配；台账显示成功但缺索赔单号或结算单号的记录改标需人工，不再显示虚假成功。",
   "macos": {
-    "file": "https://gitee.com/black-mi/eas-autoentry/releases/download/v1.7.39/EAS-AutoEntry-1.7.39-macos.zip",
-    "name": "EAS-AutoEntry-1.7.39-macos.zip",
-    "sha256": "1a90771e7219ea4f567f830fb1a0ccc30c777dc4fe8c48ed696c5eb765845c84",
-    "size": 18999310
+    "file": "https://gitee.com/black-mi/eas-autoentry/releases/download/v1.7.40/EAS-AutoEntry-1.7.40-macos.zip",
+    "name": "EAS-AutoEntry-1.7.40-macos.zip",
+    "sha256": "d15bd289141de54d1dc429a2be14ae4bfdf70665a4d8a4d66dde5ad1adebb9fe",
+    "size": 19008950
   },
   "windows": {
-    "file": "https://gitee.com/black-mi/eas-autoentry/releases/download/v1.7.39/EAS-AutoEntry-1.7.39-windows.zip",
-    "name": "EAS-AutoEntry-1.7.39-windows.zip",
-    "sha256": "58d16eb4e1ca859269669432b9959e38f8f0a0c5aefbb8ef97caca14dc142506",
-    "size": 14151130
+    "file": "https://gitee.com/black-mi/eas-autoentry/releases/download/v1.7.40/EAS-AutoEntry-1.7.40-windows.zip",
+    "name": "EAS-AutoEntry-1.7.40-windows.zip",
+    "sha256": "42664568a3115d26f47f78babe491c842b167c2f6be97abc63cb8fc3f0e7a839",
+    "size": 14171644
   }
 }
