@@ -3,13 +3,13 @@
   "released_at": "2026-12-04 18:04",
   "notes": "修复保养单误用同车其他业务完成记录的问题：完成状态按 VIN + 完整委托书号精确匹配；台账显示成功但缺索赔单号或结算单号的记录改标需人工，不再显示虚假成功。",
   "macos": {
-    "file": "https://gitee.com/black-mi/eas-autoentry/releases/download/v1.7.40/EAS-AutoEntry-1.7.40-macos.zip",
+    "file": "https://github.com/Blackmidoudou/eas-autoentry/releases/download/v1.7.40/EAS-AutoEntry-1.7.40-macos.zip",
     "name": "EAS-AutoEntry-1.7.40-macos.zip",
     "sha256": "d15bd289141de54d1dc429a2be14ae4bfdf70665a4d8a4d66dde5ad1adebb9fe",
     "size": 19008950
   },
   "windows": {
-    "file": "https://gitee.com/black-mi/eas-autoentry/releases/download/v1.7.40/EAS-AutoEntry-1.7.40-windows.zip",
+    "file": "https://github.com/Blackmidoudou/eas-autoentry/releases/download/v1.7.40/EAS-AutoEntry-1.7.40-windows.zip",
     "name": "EAS-AutoEntry-1.7.40-windows.zip",
     "sha256": "42664568a3115d26f47f78babe491c842b167c2f6be97abc63cb8fc3f0e7a839",
     "size": 14171644
